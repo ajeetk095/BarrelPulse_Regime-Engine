@@ -1,0 +1,3 @@
+**Short:** Energy risk intelligence: HMM oil-market regimes + Bayesian network + risk analytics for 500–1,000 energy companies (Streamlit).
+**Topics:** quantitative-finance, risk-management, hidden-markov-model, bayesian-network, energy, crude-oil, streamlit, portfolio-risk, var, python
+**About:** Combines MScFE 660 GWP1 (research foundation), GWP2/3 (3-state Gaussian HMM + hill-climbing Bayesian network with validation-only selection and baselines) and a new energy-industry layer (oil/market/tail betas, absorption ratio, portfolio VaR/ES, Euler contributions). Live FRED/EIA/Yahoo data with fallbacks. Academic research — not investment advice.

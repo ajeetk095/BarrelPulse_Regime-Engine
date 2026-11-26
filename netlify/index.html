@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BarrelPulse — Energy Risk Intelligence</title>
+<meta name="description" content="BarrelPulse: oil-regime detection (HMM + Bayesian network), macro dependency analysis and energy-company risk analytics. Academic research by Ajeet Kumar; not investment advice.">
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#070A0F;--panel:#0F1520;--line:#22304a;--text:#ECEFF1;--mute:#9AA7B1;--c1:#22D3EE;--c2:#A78BFA;--c3:#F472B6;--c4:#FBBF24;--ok:#34D399;--bad:#F87171}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 600px at 10% -10%,rgba(167,139,250,.18),transparent 60%),radial-gradient(900px 500px at 100% 0,rgba(34,211,238,.14),transparent 55%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--c1)}.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+nav{position:sticky;top:0;backdrop-filter:blur(10px);background:rgba(7,10,15,.75);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:18px;align-items:center;height:54px;flex-wrap:wrap}nav b{font-size:18px}nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:var(--c1)}
+.grad{background:linear-gradient(90deg,var(--c1),var(--c2) 45%,var(--c3) 75%,var(--c4));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{padding:72px 0 40px}.hero h1{font-size:clamp(40px,8vw,72px);line-height:1.05;margin:.2em 0}.kick{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--c1)}
+.hero p{max-width:720px;color:var(--mute);font-size:19px}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin:6px 8px 6px 0;border:1px solid var(--line);color:var(--text)}
+.btn.p{background:linear-gradient(90deg,var(--c1),var(--c2));color:#06080C;border:0}.btn:hover{border-color:var(--c3)}.btn.off{opacity:.5;pointer-events:none}
+section{padding:36px 0}h2{font-size:28px;margin:0 0 14px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:linear-gradient(160deg,rgba(34,211,238,.06),rgba(167,139,250,.06));border:1px solid rgba(167,139,250,.3);border-radius:14px;padding:18px}
+.card h3{margin:.1em 0 .4em;font-size:17px;color:#A3E635}.card p{margin:0;color:var(--mute);font-size:14.5px}
+.kpi{border-top:3px solid;border-image:linear-gradient(90deg,var(--c1),var(--c2),var(--c3)) 1;background:var(--panel);border-radius:6px;padding:14px}
+.kpi small{color:var(--mute);text-transform:uppercase;letter-spacing:.08em;font-size:11px}.kpi div{font:700 28px ui-monospace,Consolas,monospace;color:var(--c4)}.kpi span{color:var(--mute);font-size:12.5px}
+.note{border-left:4px solid var(--c4);background:rgba(251,191,36,.08);padding:12px 16px;border-radius:6px;color:#e9dca8;font-size:14.5px}
+.layers{display:grid;gap:10px}.layer{padding:16px;border-radius:12px;border:1px solid var(--line);background:var(--panel)}.layer b{color:var(--c1)}
+iframe{width:100%;height:720px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0;color:var(--mute);font-size:13px}
+</style></head><body>
+<nav><div class="wrap"><b class="grad">BarrelPulse</b><a href="#now">Today</a><a href="#layers">Platform</a><a href="#evidence">Evidence</a><a href="#live">Live app</a><a href="#about">Developer</a></div></nav>
+<header class="hero wrap"><div class="kick">Energy Risk Intelligence Platform</div>
+<h1 class="grad">Read the regime.<br>Feel the barrel.</h1>
+<p>Oil-market regimes from a Hidden Markov Model, macro dependencies from a Bayesian network, and risk analytics across hundreds of energy companies — in one interactive platform built from three research stages (GWP1 → GWP2 → GWP3).</p>
+<a class="btn p" id="launch" href="#live">Launch the live app</a><a class="btn" href="https://github.com/ajeetk095" target="_blank" rel="noopener">GitHub</a><a class="btn" href="#about">Contact</a></header>
+
+<main class="wrap">
+<section id="now"><h2>Today’s read-out <small style="color:var(--mute);font-size:13px" id="stamp"></small></h2>
+<div class="grid" id="kpis"></div><p class="note" style="margin-top:14px" id="honest"></p></section>
+
+<section id="layers"><h2>Three layers, one platform</h2><div class="layers">
+<div class="layer"><b>1 · Research foundation (GWP1).</b> 15 macro/market series, data dictionary, 3×IQR cleaning, stylised facts (fat tails, volatility clustering), VaR/CVaR, causal skeleton and a forecasting baseline.</div>
+<div class="layer"><b>2 · Regime engine (GWP2/3).</b> 3-state Gaussian HMM (EM, multi-restart, BIC) labels Bear/Stagnant/Bull; a Bayesian network (hill-climbing, BIC/K2/BDeu, exact inference) links regimes to VIX, USD, industry and energy-CPI. Validation-only model selection; test used once; baselines reported.</div>
+<div class="layer"><b>3 · Energy industry layer.</b> 90–1,000 energy companies: oil/market betas, regime-conditional behaviour, quantile (tail) betas, absorption-ratio systemic risk, portfolio VaR/ES, Euler risk contributions and shock surfaces.</div></div></section>
+
+<section id="evidence"><h2>Evidence & honesty</h2>
+<div class="grid">
+<div class="card"><h3>Reproducible</h3><p>Every number is computed from data in the repo; 86 automated tests cover leakage controls, statistics, live-data fallbacks and every page.</p></div>
+<div class="card"><h3>Baselines first</h3><p>The regime network is compared with majority-class, persistence and random rules. It does not reliably beat the naive rule — the app says so.</p></div>
+<div class="card"><h3>Live-data aware</h3><p>FRED, EIA and Yahoo Finance with ordered fallbacks and visible data origin. Without internet it falls back to bundled data and labels it.</p></div>
+<div class="card"><h3>Not advice</h3><p>Academic research. Descriptive risk measures, not forecasts, signals or investment advice.</p></div></div></section>
+
+<section id="gwp1"><h2>GWP1 facts (monthly WTI, 2010–2024)</h2><div class="grid" id="g1"></div></section>
+
+<section id="live"><h2>Live application</h2><p style="color:var(--mute)">The interactive app runs on Streamlit (Python). This Netlify site is a static front page that links to it.</p>
+<div id="embed"></div></section>
+
+<section id="about"><h2>Developer</h2><div class="card"><h3>Ajeet Kumar — <span class="grad">Bridging code &amp; capital.</span></h3>
+<p>Quantitative finance specialist (M.Sc. Financial Engineering, B.Tech IT). Python, C++, SQL and ML — from Markowitz MVO and Black-Litterman to Monte Carlo and deep learning. 1st place IIT Kanpur ML Hackathon · Felicitated by the President of India · AI systems at Algo8.ai and Amul.</p>
+<p style="margin-top:10px"><a class="btn p" href="mailto:ajeetk095@gmail.com?subject=BarrelPulse">Email</a><a class="btn" href="https://www.linkedin.com/in/ajeek095/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/ajeetk095" target="_blank" rel="noopener">GitHub</a></p></div></section>
+</main>
+<footer><div class="wrap">BarrelPulse is academic research (MScFE 660, WorldQuant University). Learned dependencies are associations, not proof of causation. Nothing here is investment advice. <span id="gen"></span></div></footer>
+<script src="site_data.js"></script>
+<script>
+const pct=x=>(100*x).toFixed(1)+'%';
+const k=(l,v,s)=>`<div class="kpi"><small>${l}</small><div>${v}</div><span>${s}</span></div>`;
+Promise.resolve(window.SITE_DATA).then(d=>{ if(!d) throw new Error('no data');
+ document.getElementById('stamp').textContent='· computed '+d.generated_utc+' from bundled monthly data';
+ document.getElementById('kpis').innerHTML=
+  k('Oil regime',d.regime.now,d.regime.months_in_regime+' month(s) · to '+d.regime.month)+
+  k('P(stay) next month',pct(d.regime.p_stay),'HMM self-transition')+
+  k('Test accuracy',pct(d.model.test_acc),'majority baseline '+pct(d.model.test_major)+' · n='+d.model.test_n)+
+  k('Selected score',d.model.score.toUpperCase(),'chosen on validation only');
+ document.getElementById('honest').textContent='Honest status: on held-out months the regime network is '+(d.model.test_acc>d.model.test_major?'only marginally ahead of':'no better than')+' always predicting the most common regime. The platform is a transparent risk-monitoring tool, not a trading signal.';
+ document.getElementById('g1').innerHTML=
+  k('Annualised vol',d.gwp1.ann_vol_pct+'%','n='+d.gwp1.n+' months')+k('Excess kurtosis',d.gwp1.excess_kurtosis,'fat tails')+
+  k('VaR95 / CVaR95',d.gwp1.var95+'% / '+d.gwp1.cvar95+'%','monthly')+k('Max drawdown',d.gwp1.max_dd+'%','WTI spot');
+ document.getElementById('gen').textContent='Data summary generated '+d.generated_utc+'.';
+ const url=d.app_url, e=document.getElementById('embed'), b=document.getElementById('launch');
+ if(url){b.href=url;b.target='_blank';b.rel='noopener';
+  e.innerHTML=`<p><a class="btn p" href="${url}" target="_blank" rel="noopener">Open full app ↗</a></p><iframe src="${url}${url.includes('?')?'&':'?'}embed=true" title="BarrelPulse app" loading="lazy"></iframe>`;}
+ else{b.classList.add('off');e.innerHTML='<p class="note">The Streamlit app URL has not been configured yet. Run <code>python scripts/build_static_site.py --app-url https://YOUR-APP.streamlit.app</code> and redeploy.</p>';}
+}).catch(()=>{document.getElementById('honest').textContent='Static data could not be loaded.';});
+</script></body></html>

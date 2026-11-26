@@ -1,0 +1,7 @@
+# Methods
+**Regime HMM.** Features: rolling 3-month std of WTI log-returns (plus return). Gaussian HMM, EM, 8 seeds, best by BIC; Viterbi (smoothed) vs forward-filtered (causal) labels; states ordered Bear/Stagnant/Bull.
+**Bayesian network.** Nodes: WTI regime, VIX level, USD trend, industrial production trend, CPI trend (tertile-discretised). Hill climbing with BIC, AIC, K2 or BDeu; optional expert seed edges and forced-connected target; MLE or Laplace CPDs; exact enumeration inference.
+**Protocol.** Chronological 80/10/10 split; fit on train; select score on validation only; test used once; baselines: majority, persistence, random; Wilson CI, exact binomial, McNemar, KS, Mann-Whitney, Fisher.
+**GWP1.** 3×IQR winsorising, bad-data checks, interpolation, Jarque-Bera, Ljung-Box, VaR/CVaR, partial-correlation skeleton, Holt vs linear backtest.
+**Energy layer.** Two-factor OLS (WTI front-month CL=F, S&P 500): oil beta, market beta, R²; downside beta; quantile-regression tail beta; rolling absorption ratio (top eigenvalues of correlation matrix / total, Kritzman et al.) with percentile-based status; average pairwise correlation; Ledoit-Wolf covariance; Euler risk contributions; diversification ratio; effective N; VaR/ES (historical, normal, Cornish-Fisher), bootstrap VaR; linear oil×market shock surface; regime-conditional statistics.
+**Limits of interpretation.** Betas/correlations are associations from historical data; shock surfaces are linear approximations, not forecasts.

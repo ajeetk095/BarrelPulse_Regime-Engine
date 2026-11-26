@@ -1,0 +1,89 @@
+ticker,name,segment,source
+XOM,"Exxon Mobil",Integrated,seed
+CVX,"Chevron",Integrated,seed
+SHEL,"Shell",Integrated,seed
+BP,"BP",Integrated,seed
+TTE,"TotalEnergies",Integrated,seed
+E,"Eni",Integrated,seed
+EQNR,"Equinor",Integrated,seed
+PBR,"Petrobras",Integrated,seed
+SU,"Suncor Energy",Integrated,seed
+CVE,"Cenovus Energy",Integrated,seed
+IMO,"Imperial Oil",Integrated,seed
+CNQ,"Canadian Natural Resources",E&P,seed
+OXY,"Occidental Petroleum",E&P,seed
+COP,"ConocoPhillips",E&P,seed
+EOG,"EOG Resources",E&P,seed
+DVN,"Devon Energy",E&P,seed
+FANG,"Diamondback Energy",E&P,seed
+APA,"APA Corporation",E&P,seed
+CTRA,"Coterra Energy",E&P,seed
+EQT,"EQT Corporation",E&P,seed
+OVV,"Ovintiv",E&P,seed
+CHRD,"Chord Energy",E&P,seed
+MTDR,"Matador Resources",E&P,seed
+PR,"Permian Resources",E&P,seed
+SM,"SM Energy",E&P,seed
+CIVI,"Civitas Resources",E&P,seed
+MGY,"Magnolia Oil & Gas",E&P,seed
+NOG,"Northern Oil and Gas",E&P,seed
+GPOR,"Gulfport Energy",E&P,seed
+CRK,"Comstock Resources",E&P,seed
+AR,"Antero Resources",E&P,seed
+RRC,"Range Resources",E&P,seed
+EXE,"Expand Energy",E&P,seed
+TALO,"Talos Energy",E&P,seed
+VTLE,"Vital Energy",E&P,seed
+KOS,"Kosmos Energy",E&P,seed
+VIST,"Vista Energy",E&P,seed
+YPF,"YPF",Integrated,seed
+EC,"Ecopetrol",Integrated,seed
+WDS,"Woodside Energy",E&P,seed
+KMI,"Kinder Morgan",Midstream,seed
+WMB,"Williams Companies",Midstream,seed
+OKE,"ONEOK",Midstream,seed
+ET,"Energy Transfer",Midstream,seed
+EPD,"Enterprise Products Partners",Midstream,seed
+MPLX,"MPLX",Midstream,seed
+PAA,"Plains All American",Midstream,seed
+TRGP,"Targa Resources",Midstream,seed
+LNG,"Cheniere Energy",Midstream,seed
+WES,"Western Midstream",Midstream,seed
+DTM,"DT Midstream",Midstream,seed
+AM,"Antero Midstream",Midstream,seed
+CQP,"Cheniere Energy Partners",Midstream,seed
+HESM,"Hess Midstream",Midstream,seed
+ENB,"Enbridge",Midstream,seed
+TRP,"TC Energy",Midstream,seed
+PBA,"Pembina Pipeline",Midstream,seed
+MPC,"Marathon Petroleum",Refining & Marketing,seed
+VLO,"Valero Energy",Refining & Marketing,seed
+PSX,"Phillips 66",Refining & Marketing,seed
+DINO,"HF Sinclair",Refining & Marketing,seed
+PBF,"PBF Energy",Refining & Marketing,seed
+DK,"Delek US Holdings",Refining & Marketing,seed
+CVI,"CVR Energy",Refining & Marketing,seed
+PARR,"Par Pacific",Refining & Marketing,seed
+SLB,"SLB",Oilfield Services,seed
+HAL,"Halliburton",Oilfield Services,seed
+BKR,"Baker Hughes",Oilfield Services,seed
+NOV,"NOV",Oilfield Services,seed
+FTI,"TechnipFMC",Oilfield Services,seed
+WFRD,"Weatherford International",Oilfield Services,seed
+RIG,"Transocean",Oilfield Services,seed
+VAL,"Valaris",Oilfield Services,seed
+HP,"Helmerich & Payne",Oilfield Services,seed
+PTEN,"Patterson-UTI Energy",Oilfield Services,seed
+LBRT,"Liberty Energy",Oilfield Services,seed
+NE,"Noble Corporation",Oilfield Services,seed
+OII,"Oceaneering International",Oilfield Services,seed
+TDW,"Tidewater",Oilfield Services,seed
+CHX,"ChampionX",Oilfield Services,seed
+AROC,"Archrock",Oilfield Services,seed
+NBR,"Nabors Industries",Oilfield Services,seed
+XPRO,"Expro Group",Oilfield Services,seed
+RES,"RPC Inc",Oilfield Services,seed
+TS,"Tenaris",Oilfield Services,seed
+KGS,"Kodiak Gas Services",Oilfield Services,seed
+CCJ,"Cameco",Coal & Uranium,seed
+BTU,"Peabody Energy",Coal & Uranium,seed

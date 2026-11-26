@@ -1,0 +1,5 @@
+# Testing report (2026-11-26)
+**Performed:** `pytest tests` — **86 passed**, 0 failed (~100 s). Covers: chronological split and leakage controls; train-only fits; validation-only selection; statistics and baselines; BN/HMM engines; live layer with mocked HTTP (parsing, errors, ordered fallback, never raising); universe loading, CSV parsing and mocked screener; price-download failure handling; exposure, portfolio, VaR/ES and Euler math; GWP1 figures reproduced (vol 37.1%, etc.); 1,000-name scale; every page renders; parameter changes re-run; ↺ Reset restores defaults; Live mode degrades offline. Netlify page rendered in Chromium after fixing a file-protocol fetch problem (data now ships as `site_data.js`).
+**Found and fixed:** 2-state HMM chart crash; contact-form clearing error; StopException import; chart legend overlap; collapsed navigation.
+**Not performed:** real FRED/EIA/Yahoo calls and real Gmail sending (sandbox network blocked); real 500–1,000 universe download; Streamlit Cloud / Netlify deployment; mobile and concurrent-user testing; independent review.
+Tests assert mechanics and honesty, never a desired accuracy.

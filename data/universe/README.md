@@ -1,0 +1,3 @@
+# Energy universe seed
+`seed_energy_universe.csv` is a **starter list of ~90 well-known energy tickers** (ticker, name, segment) compiled from general knowledge. It is **not** an exchange-verified or licensed constituent list: some tickers may have merged, been renamed or delisted. The app drops any ticker that returns no price data and reports it.
+To reach a 500–1,000-company universe use the **Live screener** (Yahoo Finance sector screen, fetched at runtime on the deployed app) or upload your own CSV (`ticker,name,segment`). A licensed source (e.g. exchange or data-vendor constituent files) is advisable for production use.
